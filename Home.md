@@ -1,11 +1,11 @@
 # HOME
-<img width="1166" height="378" alt="image" src="https://github.com/user-attachments/assets/7cfff1e7-4356-409f-a472-744049030b1c" />
+<img width="1166" height="350" alt="image" src="https://github.com/user-attachments/assets/7cfff1e7-4356-409f-a472-744049030b1c" />
 
 안녕하세요! **일반인을 위한 문서 버전관리 서비스 DocsA**의 백엔드 프로젝트 진행 과정 기록입니다.
 
 ## Repository
 
-https://github.com/prgrms-web-devcourse-final-project/WEB5_7_2Jangs_BE
+🔗https://github.com/prgrms-web-devcourse-final-project/WEB5_7_2Jangs_BE
 
 ## Team 이장님들
 | 팀원 | 역할 | 담당 |
